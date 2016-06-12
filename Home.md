@@ -1,11 +1,11 @@
 Welcome to the typescriptdemo wiki!
 
-**# 1.Install nodejs in your machine. In my case i have  using ubunt 14.04 64-bit.**
+# 1.Install nodejs in your machine. In my case i have  using ubunt 14.04 64-bit.
 
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install -y nodejs
 sudo apt-get install -y build-essential
-# 2.New make directory 
+# 2.Make new directory 
  mkdir <your directory name>
 like:- mkdir typescript_demo
 # 3.Go in this directory  
